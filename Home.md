@@ -15,9 +15,6 @@ Welcome to the flink-realtime-streaming wiki!
       * Write some documentation this time (what gets where collected)
     * Use single receiver/manager at job manager (instead of distributed managers)
     * Merge with Flink statistics as soon as possible
-
-*) Scaling affects direct/point-wise connected tasks, aka a path/line of tasks
-
 2. Bring it together
   * Add constraint configs to task configs
   * Add BufferManager
@@ -26,6 +23,7 @@ Welcome to the flink-realtime-streaming wiki!
   * Statistics plots
   * Manual scale up/down button and APIs
 
+*) Scaling affects direct/point-wise connected tasks, aka a path/line of tasks
 
 ## Nephele vs. Flink equivalents (aka renamed parts)
 
@@ -44,7 +42,7 @@ Scheduling:
      [here](github.com/apache/flink/commit/ad31f611150b4b95147dca26932b7ad11bb4b920)
      [here](github.com/apache/flink/commit/3896831253100b1fa5935fc5bab4b7222aeabedf)
 
-Flink Roadmap: 
-https://docs.google.com/document/d/1QZ0NJC03pOBqE6vbK1Ot4bXwoBcszIqzbZ8a6B5vSEo/edit?usp=sharing
-https://cwiki.apache.org/confluence/display/FLINK/Flink+Roadmap
-https://cwiki.apache.org/confluence/display/FLINK/Project+Ideas
+Flink Roadmap(s):
+  * https://docs.google.com/document/d/1QZ0NJC03pOBqE6vbK1Ot4bXwoBcszIqzbZ8a6B5vSEo/edit?usp=sharing
+  * https://cwiki.apache.org/confluence/display/FLINK/Flink+Roadmap
+  * https://cwiki.apache.org/confluence/display/FLINK/Project+Ideas
