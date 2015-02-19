@@ -2,10 +2,58 @@ Welcome to the flink-realtime-streaming wiki!
 
 ## Roadmap
 
+1. Latency Constraints for Flink's Streaming API
+ * **Goal**: Allow users to specify latency constraints for jobs using the regular Streaming API (not JobGraph)
+ * **Steps**:
+   * Define syntax: How to specify constraints in Streaming API?
+   * Define Semantics. What do the constraints mean for data processing via the Streaming API?
+ * **Risks**:
+   * Streaming API semantics will likely break with autoscaling.  Everything that is not map() or flatMap() will break, particularly grouped Streams and windowed Streams
+ * **Hints**:
+   * It might be useful to look at Storm's Trident API. It has somewhat similar semantics 
+
+2. Qos Statistics Infrastructure
+**Goal**:
+
+**Steps**:
+
+**Risks**:
+
+**Hints**:
+
+3. Qos Web Interface
+**Goal**:
+
+**Steps**:
+
+**Risks**:
+
+**Hints**:
+
+
+4. Adaptive Output Batching
+**Goal**:
+
+**Steps**:
+
+**Risks**:
+
+**Hints**:
+
+
+5. Elastic Scaling
+**Goal**:
+
+**Steps**:
+
+**Risks**:
+
+**Hints**:
+
 1. Basis ((i) and (ii) can independently implemented)
-  1. Scheduler
-    * Add an stop/(re)start functionality on task(paths*)
-      * Analyse if this breaks distributions patterns
+  1. Scheduler and ExecutionGraph
+    * Add suspend/resume functionality for task(paths*)
+      * Prerequisite: What does this break?
       * Implement this.
     * Add some hooks, that we can extend / add custome schedulers
   2. Statistics (QoS-Forwarder/Manager in nephele)
