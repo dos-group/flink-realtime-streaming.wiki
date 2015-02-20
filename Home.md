@@ -4,52 +4,53 @@ Welcome to the flink-realtime-streaming wiki!
 
 1. Latency Constraints for Flink's Streaming API
  * **Goal**: Allow users to specify latency constraints for jobs using the regular Streaming API (not JobGraph)
- * **Steps**:
-   * Define syntax: How to specify constraints in Streaming API?
-   * Define Semantics. What do the constraints mean for data processing via the Streaming API?
- * **Risks**:
-   * Streaming API semantics will likely break with autoscaling.  Everything that is not map() or flatMap() will break, particularly grouped Streams and windowed Streams
- * **Hints**:
-   * It might be useful to look at Storm's Trident API. It has somewhat similar semantics 
+  * **Steps**:
+    * Define syntax: How to specify constraints in Streaming API?
+      * [[Constraint API]]
+    * Define Semantics. What do the constraints mean for data processing via the Streaming API?
+  * **Risks**:
+    * Streaming API semantics will likely break with autoscaling.  Everything that is not map() or flatMap() will break, particularly grouped Streams and windowed Streams
+  * **Hints**:
+    * It might be useful to look at Storm's Trident API. It has somewhat similar semantics 
 
 2. Qos Statistics Infrastructure
-**Goal**:
+  * **Goal**:
 
-**Steps**:
+  * **Steps**:
 
-**Risks**:
+  * **Risks**:
 
-**Hints**:
+  * **Hints**:
 
 3. Qos Web Interface
-**Goal**:
+  * **Goal**:
 
-**Steps**:
+  * **Steps**:
 
-**Risks**:
+  * **Risks**:
 
-**Hints**:
-
+  * **Hints**:
 
 4. Adaptive Output Batching
-**Goal**:
+  * **Goal**:
 
-**Steps**:
+  * **Steps**:
 
-**Risks**:
+  * **Risks**:
 
-**Hints**:
+  * **Hints**:
 
 
 5. Elastic Scaling
-**Goal**:
+  * **Goal**:
 
-**Steps**:
+  * **Steps**:
 
-**Risks**:
+  * **Risks**:
 
-**Hints**:
+  * **Hints**:
 
+## Roadmap sketch
 1. Basis ((i) and (ii) can independently implemented)
   1. Scheduler and ExecutionGraph
     * Add suspend/resume functionality for task(paths*)
