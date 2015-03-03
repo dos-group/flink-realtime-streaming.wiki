@@ -76,6 +76,19 @@ Welcome to the flink-realtime-streaming wiki!
 
 ## Nephele vs. Flink equivalents (aka renamed parts)
 
+### Job construction
+Nephele
+```
+...setNumberOfSubtasks(...)
+...getConfiguration()...
+```
+
+Flink
+```
+...setParallelism(...)
+...withParams(...) (not supported in Streaming version)
+```
+
 
 ## Important Links/Parts/Issues/Changes
 
