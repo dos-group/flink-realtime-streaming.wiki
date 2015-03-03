@@ -6,7 +6,7 @@ Welcome to the flink-realtime-streaming wiki!
  * **Goal**: Allow users to specify latency constraints for jobs using the regular Streaming API (not JobGraph)
   * **Steps**:
     * Define syntax: How to specify constraints in Streaming API?
-      * [[Constraint API]]
+      * [[Constraint API v1]]
     * Define Semantics. What do the constraints mean for data processing via the Streaming API?
   * **Risks**:
     * Streaming API semantics will likely break with autoscaling.  Everything that is not map() or flatMap() will break, particularly grouped Streams and windowed Streams
