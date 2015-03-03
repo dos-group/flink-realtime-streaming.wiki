@@ -11,7 +11,7 @@ Welcome to the flink-realtime-streaming wiki!
   * **Risks**:
     * Streaming API semantics will likely break with autoscaling.  Everything that is not map() or flatMap() will break, particularly grouped Streams and windowed Streams
   * **Hints**:
-    * It might be useful to look at Storm's Trident API. It has somewhat similar semantics 
+    * It might be useful to look at [Storm's Trident API](https://storm.apache.org/documentation/Trident-tutorial.html). It has somewhat similar semantics 
 
 2. Qos Statistics Infrastructure
   * **Goal**:
