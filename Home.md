@@ -77,17 +77,16 @@ Welcome to the flink-realtime-streaming wiki!
 ## Nephele vs. Flink equivalents (aka renamed parts)
 
 ### Job construction
-Nephele
-```
-...setNumberOfSubtasks(...)
-...getConfiguration()...
-```
+Parallelism:
+  * Nephele: ```setNumberOfSubtasks(...)```
+  * Flink ENV default: ``setDegreeOfParallelism(...)```
+  * Flink after Operator: ```setParallelism(...)```
 
-Flink
-```
-...setParallelism(...)
-...withParams(...) (not supported in Streaming version)
-```
+Task configuration:
+  * Nephele via configurations: ```...task.getConfiguration()...```
+  * Flink via configurations (not supported in streaming): ```...withParams(...)```
+  * Flink via serialization: ```flatMap( new SuperMapper(....) )```
+
 
 
 ## Important Links/Parts/Issues/Changes
