@@ -1,17 +1,17 @@
 One basic 30ms constraint (no overlapping) can be named or not:
 ```
-...openQosConstraint(30) // auto generated name
+...beginLatencyConstraint(30) // auto generated name
 ...flatMap...
-...finishQosConstraint()
+...finishLatencyConstraint()
 ```
 
 Two (overlapping) linear constraints need unique names:
 ```
-...openQosConstraint("constraint one", 30)
+...beginLatencyConstraint("constraint one", 30)
 ...
-...openQosConstraint("constraint two", 20)
+...beginLatencyConstraint("constraint two", 20)
 ...
-...closeQosConstraint("constraint one")
+...finishLatencyConstraint("constraint one")
 ...
-...closeQosConstraint("constraint two")
+...finishLatencyConstraint("constraint two")
 ```
