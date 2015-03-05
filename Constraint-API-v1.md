@@ -19,7 +19,7 @@ Two (overlapping) linear constraints need unique names:
 
 The fluent API methods map to "non-fluent" methods:
 ```
-stream2 = stream1.beginLatencyConstraint(30) // auto generated name
+stream2 = stream1.beginLatencyConstraint(30)
  .flatMap...
  .finishLatencyConstraint()
 ```
