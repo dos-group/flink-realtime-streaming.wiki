@@ -1,4 +1,4 @@
-Fluent API:
+### Fluent API:
 One basic 30ms constraint (no overlapping) can be named or not:
 ```
 ...beginLatencyConstraint(30) // auto generated name
@@ -29,3 +29,7 @@ maps to:
 ```
 stream1.constrainLatencyBetween(stream2, 20)
 ```
+
+### What to include?
+1. Include Edge + Task
+2. If pre/successor is source or sink task: include only edge
