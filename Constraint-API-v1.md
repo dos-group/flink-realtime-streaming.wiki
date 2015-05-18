@@ -6,6 +6,23 @@ One basic 30ms constraint (no overlapping) can be named or not:
 ...finishLatencyConstraint()
 ```
 
+*Note:* Constraints can be defined only between two DataStream tasks.
+
+The following is not allowed:
+```
+begin = source.beginLatencyConstraint()
+flatMap = begin.flatMap()
+map = begin.map()
+...
+```
+
+Rather write:
+```
+flatMap = source.beginLatencyConstraint().flatMap()
+map = source.beginLatencyConstraint().map()
+...
+```
+
 Two (overlapping) linear constraints need unique names:
 ```
 ...beginLatencyConstraint("constraint one", 30)
