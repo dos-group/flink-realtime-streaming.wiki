@@ -12,7 +12,7 @@ Change at least the following config settings in _conf/flink-conf.yaml_:
   * taskmanager.heap.mb: 512
   * taskmanager.numberOfTaskSlots: 7  (or 8?)
 
-# Use single libs (instead of fat-jar)
+# Single jar files (instead of one fat-jar distribution file)
 Use https://github.com/citlab/flink-realtime-streaming/commit/14675fadf5697b116beb471823c5106d558c5667
 
 (R)Sync files from ```flink-dist/target/flink-0.9-SNAPSHOT-lib/flink-0.9-SNAPSHOT/lib/```.
