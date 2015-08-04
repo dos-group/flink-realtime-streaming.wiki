@@ -25,3 +25,16 @@ will result in this constraint sequence:
 flatMap->map->flatMap
 ```
 Note that in this case the starting and ending vertices are included.
+
+# Setting Sampling Strategy
+
+Setting the sampling strategy can be achieved using the a setter on a Data Stream
+
+```
+source
+    .flatMap(...).setSamplingStrategy(SamplingStrategy.READ_WRITE).beginLatencyConstraint(30)
+    .map(...).finishLatencyConstraint()
+    .flatMap(...)
+    .addSink(...);
+```
+This will set the sampling strategy to READ_WRITE.
